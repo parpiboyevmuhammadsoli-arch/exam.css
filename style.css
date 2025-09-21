@@ -1,0 +1,529 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    color: #12100CB2;
+}
+.frame-twenty-nine {
+    width: 131px;
+    height: 40px;
+    margin-left: 32px;
+    margin-top: 20px;
+}
+.ul-header {
+    display: flex;
+    justify-content: center;
+    margin-left: 460px;
+    margin-top: -25px;
+    gap: 30px;
+    width: 613px;
+    height: 24px;
+    list-style: none;
+    color: #12100CB2;
+}
+.btn-one {
+    position: relative;
+    width: 80px;
+    height: 32px;
+    border-radius: 30px;
+    background-color: #000;
+    color: #ffff;
+    margin-left: 1400px;
+    top: -20px;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+.btn-one:active {
+    background-color: red;
+}
+.one-two-three {
+    width: 560px;
+    height: 176px;
+    font-family: sans-serif;
+}
+.cod-always {
+    margin-left: 65px;
+    font-size: 80px;
+    color: #000;
+    margin-top: 200px;
+}
+.p-fresh {
+    margin-top: 50px;
+    margin-left: 65px;
+    font-size: 23px;
+}
+.the-p {
+    margin-left: 65px;
+    font-size: 23px;
+}
+.btn-two {
+    width: 160px;
+    height: 46px;
+    background-color: #FFAE33;
+    color: #000;
+    border-radius: 25px;
+    margin-left: 65px;
+    margin-top: 50px;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+.btn-two:active {
+    background-color: #000;
+    color: #fff;
+}
+.p-form {
+    font-size: 16px;
+    margin-left: 249px;
+    margin-top: -40px;
+}
+.frame-thirty {
+    width: 700px;
+    height: 672px;
+    margin-left: 675px;
+    margin-top: -600px;
+}
+.img-group {
+    position: relative;
+    width: 29px;
+    height: 29px;
+    margin-left: 73px;
+    top: -50px;    
+}
+.frame-thirty-three {
+    position: relative;
+    width: 29px;
+    height: 29px;
+    margin-left: 25px;
+    top: -48px;
+}
+.frame-thirty-four {
+    position: relative;
+    width: 29px;
+    height: 29px;
+    margin-left: 27px;
+    top: -47px;
+}
+
+.h2-select {
+    margin-left: 539px;
+    width: 362px;
+    height: 64px;
+    font-family: sans-serif;
+    font-size: 54px;
+    color: #000;
+    margin-top: 500px;
+}
+.p-check {
+    text-decoration: line-through;
+    font-size: 54px;
+    margin-left: 250px;
+}
+.p-readme {
+    font-size: 54px;
+    text-decoration: line-through;
+    margin-left: 250px;
+}
+.h3-start {
+    width: 312px;
+    height: 64px;
+    font-size: 54px;
+    color: #000;
+    margin-left: 564px;
+}
+.ci-cd {
+    width: 490px;
+    height: 40px;
+    font-size: 32px;
+    color: #12100C;
+    margin-left: 65px;
+    margin-top: 300px;
+}
+.code-all {
+    width: 648px;
+    height: 128px;
+    font-size: 24px;
+    margin-left: 65px;
+}
+.btn-three {
+    width: 200px;
+    height: 35px;
+    border-radius: 10.05px;
+    background-color: #FFAE33;
+    color: #000;
+    margin-top: 200px;
+    margin-left: 65px;
+    font-size: 14px;
+}
+.btn-four {
+    width: 200px;
+    height: 35px;
+    border-radius: 10.05px;
+    background-color: #FFB0AE;
+    color: #000;
+    font-size: 14px;
+    margin-left: 20px;
+}
+.img-rectangle {
+    width: 590px;
+    height: 472px;
+    margin-left: 900px;
+    margin-top: -500px;
+}
+.h5-remote {
+    width: 775px;
+    height: 72px;
+    font-size: 54px;
+    color: #000;
+    margin-left: 350px;
+    margin-top: 100px;
+}
+.image-tweenty {
+    width: 1269px;
+    height: 821px;
+    margin-left: 100px;
+}
+.p-longer {
+    width: 877px;
+    height: 96px;
+    font-size: 24px;
+    margin-left: 300px;
+    margin-top: 40px;
+}
+.chrome {
+    width: 207px;
+    height: 47px;
+    margin-left: 450px;
+}
+.fire-box {
+    width: 199px;
+    height: 47px;
+    margin-left: 20px;
+}
+.div-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: column;
+}
+.h6-used {
+    width: 747px;
+    height: 64px;
+    font-size: 54px;
+    color: #000;
+    margin-left: 370px;
+    margin-top: 100px;
+}
+.frame-thirty-seven {
+    position: relative;
+    width: 384px;
+    height: 272px;
+    margin-left: 50px;
+    top: 20px;
+}
+.frame-thirty-eight {
+    width: 384px;
+    height: 264px;
+}
+.frame-thirty-nine {
+    position: relative;
+    margin-left: 100px;
+    top: 30px;
+}
+.used-header {
+    margin-top: 100px;
+    margin-right: 1000px;
+}
+.div-box {
+    margin-right: 1000px;
+}
+.katta-section {
+    width: 410px;
+    height: 250px;
+    background-color: #c6c0c033;
+    border-radius: 20px;
+    margin-left: -1060px;
+}
+.h3-cool {
+    width: 179px;
+    height: 24px;
+    font-size: 16px;
+    color: #12100C;
+}
+.from-here {
+    width: 329px;
+    height: 72px;
+    font-size: 16px;
+    color: #12100C;
+}
+.ben {
+    width: 89px;
+    height: 24px;
+    margin-left: 120px;
+    font-size: 16px;
+    color: #12100C;
+    line-height: 24px;
+}
+.creator {
+    width: 172px;
+    height: 24px;
+    color: #12100C;
+    margin-left: 120px;
+    font-size: 16px;
+}
+.forem {
+    width: 59px;
+    height: 24px;
+    font-size: 16px;
+    line-height: 24px;
+    color: #000;
+    margin-left: 290px;
+    margin-top: -25px;
+}
+.h4-the {
+    width: 133px;
+    height: 24px;
+    font-size: 16px;
+    color: #12100C;
+    margin-left: 120px;
+    margin-top: -40px;
+}
+.rectangle-tweenty-two {
+    position: relative;
+    width: 48px;
+    height: 48px;
+    margin-left: 40px;
+    top: -40px;
+}
+.big-div {
+    width: 410px;
+    height: 250px;
+    background-color: #c6c0c033;
+    margin-top: -250px;
+    margin-right: 200px;
+    border-radius: 10px;
+}
+.p-were {
+    width: 322px;
+    height: 72px;
+    font-size: 16px;
+    color: #12100C;
+}
+.p-plus {
+    width: 325px;
+    height: 72px;
+    font-size: 16px;
+    color: #12100C;
+}
+.h3-two {
+    width: 126px;
+    height: 24px;
+    font-size: 16px;
+    color: #12100C;
+    margin-left: 100px;
+}
+.span-one {
+    position: relative;
+    width: 153px;
+    height: 24px;
+    font-size: 16px;
+    color: #12100C;
+    font-weight: 700;
+    margin-left: 100px;
+    top: 70px;
+}
+span {
+    position: relative;
+    width: 61px;
+    height: 48px;
+    font-weight: 700;
+    color: #12100C;
+    margin-left: 260px;
+    top: -10px;
+}
+#image-id {
+    margin-left: -310px;
+     position: relative;
+    top: -10px; 
+}
+.section-small {
+    width: 410px;
+    height: 255px;
+    background-color: #c6c0c033;
+    margin-left: 655px;
+    border-radius: 10px;
+    margin-top: -253px
+}
+.look-span {
+    margin-top: -40px;
+    width: 313px;
+    height: 144px;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+}
+div > h3 {
+    margin-left: 80px;
+    font-size: 15px;
+    color: #12100C;
+}
+.ikki-tasi-bir {
+    font-size: 16px;
+    color: #12100C;
+    margin-left: 80px;
+    margin-top: 40px;
+}
+.rectagl {
+    width: 48px;
+    position: relative;
+    height: 48px;
+    margin-left: 15px;
+    top: -55px;
+}
+.header-p {
+    margin-left: 1360px;
+    margin-top: -210px;
+    font-size: 16px;
+    color: #12100C;
+}
+.image-rectangle {
+    width: 48px;
+    height: 48px;
+    margin-left: 1360px;
+    margin-top: 25px;
+}
+.h1-get  {
+    font-size: 54px;
+    color: #000;
+    margin-top: 100px;
+    text-align: center;
+}
+.frame-fifty-four {
+    width: 642px;
+    height: 651px;
+}
+.frame-fifty-eight {
+    width: 642px;
+    height: 651px;
+    margin-left: 200px;
+}
+.gitpod {
+    width: 41px;
+    height: 20px;
+    font-size: 13px;
+    margin-left: 294px;
+    color: #12100C;
+}
+.ul-box {
+    list-style: none;
+    font-size: 13px;
+    margin-left: 294px;
+    color: #12100CB2;
+}
+.developer {
+    font-size: 13px;
+    margin-left: 656px;
+    color: #12100C;
+    margin-top: -145px;
+}
+.ul-three {
+    margin-left: 656px;
+    list-style: none;
+    margin-top: 5px;
+    font-size: 12px;
+}
+.company {
+    width: 56px;
+    height: 20px;
+    font-size: 13px;
+    margin-top: -100px;
+    margin-left: 823px;
+    color: #12100C;
+}
+.ul-about {
+    list-style: none;
+    font-size: 13px;
+    margin-left: 823px;
+}
+.legal {
+    font-size: 13px;
+    color: #12100C;
+    margin-left: 1050px;
+    margin-top: -80px;
+}
+.ul-imprint {
+    list-style: none;
+    font-size: 13px;
+    margin-left: 1050px;
+}
+.frame-sixty {
+    width: 24px;
+    height: 24px;
+    margin-top: 300px;
+    margin-left: 294px;
+}
+.p-gitpod {
+    font-size: 13px;
+    color: #12100CB2;
+    margin-left: 326px;
+    margin-top: -20px;
+}
+.twitter-two {
+    width: 24px;
+    height: 24px;
+    margin-left: 1042px;
+}
+.github-two {
+    position: relative;
+    width: 24px;
+    height: 24px;
+    margin-left: 1082px;
+    top: -28px;
+}
+.massage {
+    position: relative;
+    width: 24px;
+    height: 24px;
+    margin-left: 1122px;
+    top: -55px;
+}
+.border-div {
+    width: 852px;
+    height: 57px;
+    margin-left: 50px;
+    margin-top: -220px;
+}
+.border-chiziq {
+    width: 852px;
+    height: 1px;
+    margin-left: 294px;
+    margin-top: 120px;
+}
+.footer-box {
+    width: 1530px;
+    margin-top: 330px;
+    height: 48px;
+    background-color: #ECE7E5;
+}
+footer > div > p {
+    position: relative;
+    font-size: 16px;
+    color: #12100CB2;
+    margin-left: 25px;
+    top: 20px;
+}
+.btn-footer {
+    width: 163px;
+    height: 32px;
+    margin-left: 1330px;
+    margin-top: -30px;
+    border-radius: 8px;
+    background-color: #F9F9F9;
+    font-size: 16px;
+}
+
+.btn-footer:active {
+    background-color: #00FFFF;
+}
